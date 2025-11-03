@@ -21,9 +21,6 @@ wheels/
 *.egg
 
 # Environment files
-.env
-.env.local
-.env.production
 
 # Virtual environments
 .venv
@@ -34,7 +31,6 @@ env.bak/
 venv.bak/
 
 # IDE
-.vscode/
 .idea/
 *.swp
 *.swo
